@@ -1,0 +1,73 @@
+.container-table {
+  margin-left: 50px;
+  border-radius: 10px;
+  background-color: white;
+  box-shadow: 2px 1px 8px gray;
+  border-collapse: separate; 
+  border-spacing: 0;
+  overflow: hidden;
+  width: 90%;
+}
+
+
+.container-table th,
+.container-table td {
+  border-bottom: 1px solid #ccc; /* 🔹 Línea separadora */
+  padding: 10px;
+  text-align: left;
+  transition: background-color 0.2s ease; /* Suave transición */
+  cursor: pointer; /* 🔹 Cursor tipo mano al pasar */
+}
+
+
+th {
+  background-color: #3dd2ff;
+  color: white;
+  text-transform: uppercase;
+}
+
+
+.container-table tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+
+.container-table tr:hover td {
+  background-color: #e8f6ff; 
+}
+
+.container-title{
+  margin: -15px 10px -40px 50px;
+}
+
+.container-binvenido{
+  background-color: #3dd2ff;
+  color: white;
+}
+
+.container-link{
+  text-decoration: none;
+  color: white;
+  background-color: #3dd2ff;
+  padding: 4px 7px;
+  border-radius: 5px;
+}
+
+.container-link:hover {
+  background-color: #7dddfa;
+  transform: scale(1.1);
+}
+
+.container-delete{
+  background-color: rgb(245, 41, 41);
+  color: white;
+  margin:  7px auto;
+  padding: 4px;
+  border: none;
+  border-radius: 5px;
+}
+
+.container-delete:hover{
+  background-color: rgb(235, 131, 131);
+  cursor: pointer;
+}
